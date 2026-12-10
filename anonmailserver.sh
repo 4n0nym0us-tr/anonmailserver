@@ -601,7 +601,7 @@ gerekebilir.
 
 Bu kayıtlar \033[34m~/dns_anonmailserver\033[0m dosyasına da kaydedildi.
 
-İşlem tamamlandı! Kullanıcı/​hesap ekleme ve giriş yapma için README'ye
+İşlem tamamlandı! Kullanıcı/hesap ekleme ve giriş yapma için README'ye
 bakın.
 
 Yapımcı: anonsec (https://anonsec.tr)
